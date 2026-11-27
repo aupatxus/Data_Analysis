@@ -5157,7 +5157,7 @@ Entre sus parámetros destacan:
 - `text_color`: color del texto.
 - `inner_icon_style`: estilos CSS aplicados al icono interior.
 
-### Ejemplo
+> Ejemplo
 
 ```python
 cm_enum_df = pd.DataFrame({
@@ -5231,7 +5231,7 @@ Aunque visualmente pueden parecer similares, presentan una diferencia importante
 
 La clase `Circle` crea un círculo cuyo radio se especifica en metros.
 
-### Parámetros
+> Parámetros
 
 | Parámetro | Descripción |
 |---|---|
@@ -5239,7 +5239,7 @@ La clase `Circle` crea un círculo cuyo radio se especifica en metros.
 | `radius` | Radio del círculo en metros. |
 | `color` | Color del borde. |
 
-### Ejemplo
+> Ejemplo
 
 ```python
 folium.Circle(
@@ -5255,7 +5255,7 @@ En este ejemplo, el círculo tiene un radio de 100.000 metros.
 
 La clase `CircleMarker` crea un círculo cuyo radio se especifica en píxeles.
 
-### Parámetros
+> Parámetros
 
 | Parámetro | Descripción |
 |---|---|
@@ -5264,7 +5264,7 @@ La clase `CircleMarker` crea un círculo cuyo radio se especifica en píxeles.
 | `color` | Color del borde. |
 | `fill_color` | Color de relleno. |
 
-### Ejemplo
+> Ejemplo
 
 ```python
 folium.CircleMarker(
@@ -5309,7 +5309,7 @@ Cada elemento contiene:
 [latitude, longitude]
 ```
 
-### Ejemplo de ruta
+> Ejemplo de ruta
 
 ```python
 route_lats_longs = [
@@ -5350,7 +5350,7 @@ plugins.AntPath()
 
 Este plugin permite representar rutas mediante una línea animada con un efecto de movimiento.
 
-### Ejemplo
+> Ejemplo
 
 ```python
 map_ant_route = folium.Map(
@@ -5443,7 +5443,7 @@ Folium permite organizar capas mediante:
 
 La clase `FeatureGroup` permite agrupar diferentes elementos geográficos dentro de una misma capa.
 
-### Ejemplo
+> Ejemplo
 
 ```python
 all_subgroups = folium.FeatureGroup(
@@ -5459,7 +5459,7 @@ En este caso se crea un grupo principal llamado `all sales regions`.
 
 La clase `FeatureGroupSubGroup` permite crear subgrupos dentro de un grupo principal.
 
-### Ejemplo completo
+> Ejemplo completo
 
 ```python
 map_with_subgroups = folium.Map(
@@ -5647,7 +5647,7 @@ La clase utilizada es:
 folium.Choropleth()
 ```
 
-### Parámetros principales
+> Parámetros principales
 
 | Parámetro | Descripción |
 |---|---|
@@ -5662,7 +5662,7 @@ folium.Choropleth()
 | `legend_name` | Título de la leyenda. |
 | `highlight` | Permite resaltar las regiones al interactuar con ellas. |
 
-### Ejemplo completo
+> Ejemplo completo
 
 ```python
 map_choropleth = folium.Map(
@@ -5973,7 +5973,7 @@ Para ello se utiliza:
 folium.LatLngPopup()
 ```
 
-### Ejemplo
+> Ejemplo
 
 ```python
 map_lat_long = folium.Map(
@@ -6320,7 +6320,7 @@ Se utiliza el método:
 m.choropleth()
 ```
 
-### Ejemplo completo
+> Ejemplo completo
 
 ```python
 m.choropleth(
@@ -6433,19 +6433,19 @@ El notebook utiliza diferentes archivos externos para construir las representaci
 
 ## Formatos geográficos y estadísticos
 
-### GeoJSON
+> GeoJSON
 
 Formato utilizado para almacenar información geográfica estructurada.
 
 Permite representar geometrías y propiedades asociadas a diferentes elementos territoriales.
 
-### CSV
+> CSV
 
 Formato de texto utilizado para almacenar información tabular.
 
 En este notebook se utiliza para guardar datos estadísticos asociados a territorios.
 
-### PNG
+> PNG
 
 Formato de imagen utilizado para incorporar elementos gráficos sobre un mapa mediante `ImageOverlay`.
 
@@ -6706,7 +6706,7 @@ Existen dos enfoques principales para localizar etiquetas dentro del árbol:
 
 > **Nota:** Se recomienda dominar los **selectores CSS** (`select` / `select_one`), ya que ofrecen mayor potencia y son el estándar utilizado en herramientas más avanzadas como Playwright o Crawl4AI.
 
-### Extracción de atributos y texto
+> Extracción de atributos y texto
 Una vez localizado un elemento, se pueden extraer sus datos mediante:
 * `.text` o `.get_text(strip=True)`: Extrae el texto interior limpiando espacios en blanco innecesarios.
 * `elemento["atributo"]`: Accede al valor de un atributo HTML específico (como `href`, `title` o `class`).
@@ -6755,7 +6755,7 @@ Debido a que `requests` únicamente descarga el HTML estático inicial y **no ej
 | **Control total**: Permite gestionar cabeceras, cookies y sesiones al detalle. | **Sin interacción**: No permite hacer clics, rellenar formularios ni hacer *scroll* infinito. |
 | **Ideal para prototipos**: Perfecto para webs estáticas y extracciones puntuales. | **Escalabilidad manual**: Requiere programar manualmente reintentos, colas o asincronía. |
 
-### ¿Cuándo utilizar este enfoque?
+> ¿Cuándo utilizar este enfoque?
 Es la opción recomendada como **primer intento** en cualquier proyecto de extracción, así como para **webs estáticas**, tablas HTML sencillas y **prototipos rápidos** debido a su bajo coste computacional y simplicidad.
 
 
@@ -6795,7 +6795,7 @@ El navegador interpreta el código fuente (incluyendo JavaScript) y construye el
 
 Para controlar un navegador mediante programación se requiere un **controlador (*WebDriver*)** específico (por ejemplo, `ChromeDriver` para Google Chrome) que coincida con la versión del navegador instalado (verificable en `chrome://settings/help`).
 
-### Inicialización básica y opciones
+> Inicialización básica y opciones
 * **`Service` y `ChromeOptions`**: Permiten configurar la ruta del ejecutable del controlador y parámetros del navegador (como el modo `--headless` para ejecutar en segundo plano sin abrir ventana).
 * **`undetected-chromedriver` (`uc`)**: Variante optimizada de ChromeDriver diseñada para evitar bloqueos de sistemas anti-bot que detectan navegadores automatizados.
 * **Objeto `driver`**: Es la instancia principal que representa la sesión del navegador y permite navegar (`driver.get(url)`), retroceder (`driver.back()`) o cerrar la sesión (`driver.quit()`).
@@ -6823,7 +6823,7 @@ Selenium ofrece dos métodos principales sobre el objeto `driver` (o sobre cualq
 * `find_element(By.ESTRATEGIA, "valor")`: Devuelve el **primer** elemento coincidente (lanza una excepción `NoSuchElementException` si no existe).
 * `find_elements(By.ESTRATEGIA, "valor")`: Devuelve una **lista** con todos los elementos que coinciden.
 
-### Estrategias de búsqueda (`By`)
+> Estrategias de búsqueda (`By`)
 
 | Estrategia | Ejemplo de uso | Descripción |
 | :--- | :--- | :--- |
@@ -6840,13 +6840,13 @@ Selenium ofrece dos métodos principales sobre el objeto `driver` (o sobre cualq
 
 Cada elemento localizado es un objeto de tipo `WebElement` que permite tanto leer propiedades como simular acciones del usuario:
 
-### Lectura y captura de datos
+> Lectura y captura de datos
 * `.text`: Extrae el texto visible contenido dentro de la etiqueta.
 * `.tag_name`: Devuelve el tipo de etiqueta HTML (ej. `'button'`, `'input'`).
 * `.get_attribute("nombre")`: Obtiene el valor de cualquier atributo del elemento.
 * `.screenshot("archivo.png")`: Guarda una captura de pantalla específica de ese elemento.
 
-### Simulación de acciones
+> Simulación de acciones
 * `.click()`: Simula un clic del ratón (útil para aceptar/rechazar cookies o abrir enlaces).
 * `.send_keys("texto")`: Escribe texto dentro de un campo de entrada (`<input>`). También permite enviar teclas especiales importando `Keys` (ej. `Keys.ENTER`).
 * `.clear()`: Borra el contenido escrito previamente en un campo de texto.
